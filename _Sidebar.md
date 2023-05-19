@@ -5,6 +5,7 @@
 ## Core
 
 - [Bindings](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Bindings)
+- [Bindings](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Construction-Methods)
 
 
 ## Advanced
