@@ -11,4 +11,4 @@
 
 - [Factories](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Factories)
   - [Creating Objects Dynamically](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Factories:-Creating-Objects-Dynamically)
-  - [Sub-Containers And Facades](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Sub-Containers-And-Factory-Facades)
+  - [Sub-Containers And Factory-Facades](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Sub-Containers-And-Factory-Facades)
