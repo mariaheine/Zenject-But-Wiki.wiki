@@ -1,5 +1,17 @@
 ## Construction Methods
 
+<details>
+<summary>Details</summary>
+
+- [Common](#common)
+- [From Factory](#from-factory)
+- [From Unity Prefab](#from-prefab)
+- [From Unity Hierarchy](#from-unity-hierarchy)
+- [From Unity Resources](#from-unity-resources)
+- [From Resolve](#from-resolve)
+
+</details>
+
 ### Common
 ---
 1. **FromNew** - Create via the C# new operator. This is the default if no construction method is specified.
@@ -56,7 +68,7 @@
     ```
 
 
-### Factory
+### From Factory
 ---
 1. **FromFactory** - Create instance using a custom factory class.  This construction method is similar to `FromMethod` except can be cleaner in cases where the logic is more complicated or requires dependencies (since the factory itself can have dependencies injected)
 
@@ -120,7 +132,7 @@
     ```
 
 
-### Prefab
+### From Prefab
 ---
 1. **FromComponentInNewPrefab** - Instantiate the given prefab as a new game object, inject any MonoBehaviour's on it, and then search the result for type **ResultType** in a similar way that `GetComponentInChildren` works
 
