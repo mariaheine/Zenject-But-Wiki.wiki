@@ -1,5 +1,7 @@
-### Construction Methods
+## Construction Methods
 
+### Common
+---
 1. **FromNew** - Create via the C# new operator. This is the default if no construction method is specified.
 
     ```csharp
@@ -53,6 +55,9 @@
     }
     ```
 
+
+### Factory
+---
 1. **FromFactory** - Create instance using a custom factory class.  This construction method is similar to `FromMethod` except can be cleaner in cases where the logic is more complicated or requires dependencies (since the factory itself can have dependencies injected)
 
     ```csharp
@@ -114,6 +119,9 @@
     Container.Bind<Foo>().FromIFactory(x => x.To<FooFactory>().AsCached()).AsSingle();
     ```
 
+
+### Prefab
+---
 1. **FromComponentInNewPrefab** - Instantiate the given prefab as a new game object, inject any MonoBehaviour's on it, and then search the result for type **ResultType** in a similar way that `GetComponentInChildren` works
 
     ```csharp
@@ -160,6 +168,9 @@
 
     **ResultType** must derive from UnityEngine.MonoBehaviour / UnityEngine.Component in this case
 
+
+### From Unity Hierarchy
+---
 1. **FromNewComponentOn** - Instantiate a new component of the given type on the given game object
 
     ```csharp
@@ -240,6 +251,8 @@
 
     **ResultType** must derive from UnityEngine.MonoBehaviour / UnityEngine.Component in this case
 
+### From Unity Resources
+---
 1. **FromResource** - Create by calling the Unity3d function `Resources.Load` for **ResultType**.  This can be used to load any type that `Resources.Load` can load, such as textures, sounds, prefabs, etc.
 
     ```csharp
@@ -260,6 +273,8 @@
 
 1. **FromNewScriptableObjectResource** - Same as FromScriptableObjectResource except it will instantiate a new copy of the given scriptable object resource.  This can be useful if you want to have multiple distinct instances of the given scriptable object resource, or if you want to ensure that the saved values for the scriptable object are not affected by changing at runtime.
 
+### From Resolve
+---
 1. **FromResolve** - Get instance by doing another lookup on the container (in other words, calling `DiContainer.Resolve<ResultType>()`).  Note that for this to work, **ResultType** must be bound in a separate bind statement.  This construction method can be especially useful when you want to bind an interface to another interface, as shown in the below example
 
     ```csharp
