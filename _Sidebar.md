@@ -2,6 +2,10 @@
 
 - [Introduction](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Introduction)
 
+## Core
+
+- [Bindings](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Bindings)
+
 
 ## Advanced
 
