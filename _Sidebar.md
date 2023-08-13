@@ -9,7 +9,7 @@
 
 ## The Crux
 
-- [Factories](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Factories)
+- Factories
   - [Creating Objects Dynamically](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Factories:-Creating-Objects-Dynamically)
   - [Sub-Containers And Factory-Facades](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Sub-Containers-And-Factory-Facades)
 
