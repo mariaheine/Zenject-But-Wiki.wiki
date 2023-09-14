@@ -1,11 +1,11 @@
 You can also give an ID to your binding if you need to have distinct bindings for the same type, and you don't want it to just result in a `List<>`.  For example:
 
 ```csharp
+// Installer
 Container.Bind<IFoo>().WithId("foo").To<Foo1>().AsSingle();
 Container.Bind<IFoo>().To<Foo2>().AsSingle();
 
-...
-
+// User
 public class Bar1
 {
     [Inject(Id = "foo")]
