@@ -18,6 +18,8 @@
   - [Optional Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Optional-Binding)
   - [Conditional Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Conditional-Bindings)
   - [List Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/List-Binding)
+  - [Global Binding aka. Project Context](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Global-Binding-aka.-Project-Context)
+  - [Non-Generic Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Non-Generic-Binding)
 - Factories
   - [Binding]()
   - [Creating Objects Dynamically](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Factories:-Creating-Objects-Dynamically)
