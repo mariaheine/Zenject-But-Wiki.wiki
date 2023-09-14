@@ -15,6 +15,9 @@
 
 - Binding
   - [Game Object Bind Methods](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Game-Object-Bind-Methods)
+  - [Optional Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Optional-Binding)
+  - [Conditional Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Conditional-Bindings)
+  - [List Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/List-Binding)
 - Factories
   - [Binding]()
   - [Creating Objects Dynamically](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Factories:-Creating-Objects-Dynamically)
