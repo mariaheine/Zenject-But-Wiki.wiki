@@ -19,6 +19,7 @@
   - [Conditional Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Conditional-Bindings)
   - [List Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/List-Binding)
   - [Global Binding aka. Project Context](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Global-Binding-aka.-Project-Context)
+  - [Identifiers](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Identifiers)
   - [Non-Generic Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Non-Generic-Binding)
 - Factories
   - [Binding]()
