@@ -1,5 +1,3 @@
-# Global Binding aka. Project Context
-
 This all works great for each individual scene, but what if you have dependencies that you wish to persist permanently across all scenes?  In Zenject you can do this by adding installers to a `ProjectContext` object.
 
 To do this, first you need to create a prefab for the `ProjectContext,` and then you can add installers to it.  You can do this most easily by selecting the menu item `Edit -> Zenject -> Create Project Context`. You should then see a new asset in the folder `Assets/Resources` called 'ProjectContext'.  Alternatively, you can right click somewhere in Projects tab and select `Create -> Zenject -> ProjectContext`.
