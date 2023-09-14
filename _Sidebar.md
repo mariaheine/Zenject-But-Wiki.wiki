@@ -21,6 +21,7 @@
   - [Global Binding aka. Project Context](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Global-Binding-aka.-Project-Context)
   - [Identifiers](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Identifiers)
   - [Non-Generic Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Non-Generic-Binding)
+  - [Convention-Based Binding](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Convention-Based-Binding)
 - Factories
   - [Binding]()
   - [Creating Objects Dynamically](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Factories:-Creating-Objects-Dynamically)
