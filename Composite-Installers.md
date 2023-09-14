@@ -34,23 +34,23 @@ If the developer add some installers to the CompositeScriptableObjectInstaller a
 - Set "MonoInstaller"s (including "CompositeMonoInstaller") to "CompositeMonoInstaller"
 - Set "CompositeMonoInstaller" to any "Context"
 
-![](./Images/CompositeInstaller/CompositeMonoInstallerInspector.jpg)
+![](https://github.com/mariaheine/Zenject-But-Wiki/blob/master/Documentation/Images/CompositeInstaller/CompositeMonoInstallerInspector.jpg)
 
 ### CompositeScriptableObjectInstaller
 - Select `Create -> Zenject -> Composite Scriptable Object Installer` to create the asset
 
-![](./Images/CompositeInstaller/CompositeScriptableObjectInstallerCreateAsset.jpg)
+![](https://github.com/mariaheine/Zenject-But-Wiki/blob/master/Documentation/Images/CompositeInstaller/CompositeScriptableObjectInstallerCreateAsset.jpg)
 
 - Set "ScriptableObjectInstaller"s (including "CompositeScriptableObjectInstaller") to "CompositeScriptableObjectInstaller"
 
-![](./Images/CompositeInstaller/CompositeScriptableObjectInstallerInspector.jpg)
+![](https://github.com/mariaheine/Zenject-But-Wiki/blob/master/Documentation/Images/CompositeInstaller/CompositeScriptableObjectInstallerInspector.jpg)
 
 - Set "CompositeScriptableObjectInstaller" to any Context
 
-![](./Images/CompositeInstaller/CompositeScriptableObjectInstallerInstall.jpg)
+![](https://github.com/mariaheine/Zenject-But-Wiki/blob/master/Documentation/Images/CompositeInstaller/CompositeScriptableObjectInstallerInstall.jpg)
 
 ### FYI
 - If any circular references are found in a composite installer, the property on the inspector will get red as a warning
 
-![](./Images/CompositeInstaller/CompositeMonoInstallerCircularReference.jpg)
-![](./Images/CompositeInstaller/CompositeScriptableObjectInstallerCircularReference.jpg)
+![](https://github.com/mariaheine/Zenject-But-Wiki/blob/master/Documentation/Images/CompositeInstaller/CompositeMonoInstallerCircularReference.jpg)
+![](https://github.com/mariaheine/Zenject-But-Wiki/blob/master/Documentation/Images/CompositeInstaller/CompositeScriptableObjectInstallerCircularReference.jpg)
