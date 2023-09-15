@@ -34,7 +34,7 @@ If the developer add some installers to the CompositeScriptableObjectInstaller a
 - Set "MonoInstaller"s (including "CompositeMonoInstaller") to "CompositeMonoInstaller"
 - Set "CompositeMonoInstaller" to any "Context"
 
-![](https://github.com/mariaheine/Zenject-But-Wiki/blob/master/Documentation/Images/CompositeInstaller/CompositeMonoInstallerInspector.jpg)
+![](https://github.com/mariaheine/Zenject-But-Wiki/blob/master/Documentation/Images/CompositeIns### taller/CompositeMonoInstallerInspector.jpg)
 
 ### CompositeScriptableObjectInstaller
 - Select `Create -> Zenject -> Composite Scriptable Object Installer` to create the asset
