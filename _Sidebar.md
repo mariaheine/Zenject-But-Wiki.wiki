@@ -8,10 +8,6 @@
 - [Construction Methods](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Construction-Methods)
 - [Object Graph Validation](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Object-Graph-Validation)
 
-## The Crux
-
- - xd
-
 ## Advanced
 
 - Binding
