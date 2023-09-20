@@ -28,7 +28,7 @@ Then in your installer you can include:
 Container.Bind(typeof(Logger), typeof(IInitializable), typeof(IDisposable)).To<Logger>().AsSingle();
 ```
 
-Or you can use the [BindInterfaces shortcut](#bindinterfacesto-and-bindinterfacesandselfto):
+Or you can use the [[BindInterfaces shortcut|BindInterfacesTo and BindInterfacesAndSelfTo]]:
 
 ```csharp
 Container.BindInterfacesAndSelfTo<Logger>().AsSingle();
