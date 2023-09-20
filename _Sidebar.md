@@ -31,6 +31,6 @@
   - [Runtime Parameters For Installers](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Runtime-Parameters-For-Installers)
   - [Composite Installers](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Composite-Installers)
 - Factories
-  - [Creating Objects Dynamically](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Factories:-Creating-Objects-Dynamically)
+  - [[Creating Objects Dynamically|Creating Objects Dynamically]]
   - [Sub-Containers And Factory-Facades](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Sub-Containers-And-Factory-Facades)
 
