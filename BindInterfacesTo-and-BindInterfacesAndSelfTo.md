@@ -1,5 +1,3 @@
-### BindInterfacesTo and BindInterfacesAndSelfTo
-
 If you end up using the `ITickable`, `IInitializable`, and `IDisposable` interfaces as described above, you will often end up with code like this:
 
 ```csharp
