@@ -1,8 +1,9 @@
 ## Core
 
 - [Introduction](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Introduction)
-- [[Bindings|Bindings]]
-- [Construction Methods](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Construction-Methods)
+- Register Bindings to the DI Container
+  - [[Bindings|Bindings]]
+  - [Construction Methods](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Construction-Methods)
 - [Object Graph Validation](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Object-Graph-Validation)
 - [[General Guidelines Recommendations Gotchas Tips and Tricks|General Guidelines, Recommendations, Gotchas, Tips and Tricks]]
 - [[Cheatsheet|Cheatsheet]]
