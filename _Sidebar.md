@@ -11,7 +11,7 @@
   - [[BindInterfacesTo and BindInterfacesAndSelfTo|BindInterfacesTo and BindInterfacesAndSelfTo]]
   - [[Update and Initialization Order|Update and Initialization Order]]
 - [Object Graph Validation](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Object-Graph-Validation)
-- [Scene Bindings|Scene Bindings]
+- [[Scene Bindings|Scene Bindings]]
 - [[General Guidelines Recommendations Gotchas Tips and Tricks|General Guidelines, Recommendations, Gotchas, Tips and Tricks]]
 - [[Cheatsheet|Cheatsheet]]
 
