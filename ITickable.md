@@ -18,8 +18,8 @@ Then, to hook it up in an installer:
 Container.Bind<ITickable>().To<Ship>().AsSingle();
 ```
 
-Or if you don't want to have to always remember which interfaces your class implements, you can use the [shortcut described here](#bindinterfacesto-and-bindinterfacesandselfto)
+Or if you don't want to have to always remember which interfaces your class implements, you can use the [[shortcut described here|BindInterfacesTo and BindInterfacesAndSelfTo]].
 
-Note that the order that the Tick() is called in for all ITickables is also configurable, as outlined [here](#update--initialization-order).
+Note that the order that the Tick() is called in for all ITickables is also configurable, as outlined [[here|Update and Initialization Order]].
 
 Also note that there are interfaces `ILateTickable` and `IFixedTickable` which mirror Unity's LateUpdate and FixedUpdated methods
