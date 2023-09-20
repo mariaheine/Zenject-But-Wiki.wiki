@@ -68,7 +68,7 @@ Yet another way to do this is to use the `ZenjectBinding` component.  You can do
 
 For example, if you have a MonoBehaviour of type `Foo` in your scene, you can just add `ZenjectBinding` alongside it, and then drag the Foo component into the Component property of the ZenjectBinding component.
 
-[[/images/AutoBind1.png|Automatic Binding Image]]
+[[Automatic Binding Image|images/AutoBind1.png|]]
 
 Then our installer becomes:
 
