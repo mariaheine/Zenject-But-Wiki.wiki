@@ -45,3 +45,5 @@
   - [Runtime Parameters For Installers](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Runtime-Parameters-For-Installers)
   - [Composite Installers](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Composite-Installers)
 
+## Additions
+- [[Philosophy Of Zenject|Philosophy Of Zenject]]
