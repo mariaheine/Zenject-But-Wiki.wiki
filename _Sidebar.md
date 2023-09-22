@@ -3,6 +3,7 @@
 - [Introduction](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Introduction)
 - Register Bindings to the DI Container
   - [[Bindings|Bindings]]
+  - [[Scene Hierarchy Bindings|Scene Hierarchy Bindings]]
   - [Construction Methods](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Construction-Methods)
 - Using Non-MonoBehaviour Classes
   - [[ITickable|ITickable]]
@@ -11,7 +12,6 @@
   - [[BindInterfacesTo and BindInterfacesAndSelfTo|BindInterfacesTo and BindInterfacesAndSelfTo]]
   - [[Update and Initialization Order|Update and Initialization Order]]
 - [Object Graph Validation](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Object-Graph-Validation)
-- [[Scene Hierarchy Bindings|Scene Hierarchy Bindings]]
 - [[General Guidelines Recommendations Gotchas Tips and Tricks|General Guidelines, Recommendations, Gotchas, Tips and Tricks]]
 - [[Cheatsheet|Cheatsheet]]
 
