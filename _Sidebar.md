@@ -24,6 +24,7 @@
 - Scene Loading & Zenject
   - [[Injecting data across scenes|Injecting data across scenes]]
   - [[Multi Scene Editing in Zenject aka. Scene Parenting Using Contract Names|Multi Scene Editing in Zenject aka. Scene Parenting Using Contract Names]]
+  - [[Default Scene Parents|Default Scene Parents]]
 
 ## Advanced
 
