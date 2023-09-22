@@ -1,4 +1,4 @@
-🔥 *notice below mention of 'Extenject' instead of 'Zenject', this is already present in original Zenject documentation, how did that slip get in there, did zenject original creator cooperate on Extenject? consider moving to extenject since Zenject is kinda forlorn, what changes does it introduce?*
+🔥 *notice below mention of 'Extenject' instead of 'Zenject', this is already present in original Zenject documentation, how did that slip get in there, did zenject original creator cooperate on Extenject? consider moving to extenject since Zenject is kinda forlorn, what changes does it introduce?* i suppose this is because original author of zenject must have merged in changes from extenject which is cool
 
 > Extenject allows you to compose your installers into tree structures. The so called *composite design pattern*. Where the `CompositeMonoInstaller` > and `CompositeScripableObjectInstaller` are the *nodes* and the child installers the *leaves*.
 > A special use case - that's worthwhile to mention - is for smooth installation and updating of your asset packages in other projects. 
