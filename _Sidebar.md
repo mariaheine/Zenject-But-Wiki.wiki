@@ -21,6 +21,7 @@
 - Factories
   - [[Creating Objects Dynamically|Creating Objects Dynamically]]
   - [Sub-Containers And Factory-Facades](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Sub-Containers-And-Factory-Facades)
+  - [[ZenAutoInjecter|ZenAutoInjecter]]
 - Scene Loading & Zenject
   - [[Injecting data across scenes|Injecting data across scenes]]
   - [[Multi Scene Editing in Zenject aka. Scene Parenting Using Contract Names|Multi Scene Editing in Zenject aka. Scene Parenting Using Contract Names]]
