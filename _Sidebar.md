@@ -1,7 +1,7 @@
 ## Core
 
 - [Introduction](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Introduction)
-- Register Bindings to the DI Container
+- Register Bindings to the DI Container (rework this section maybe split it into segments)
   - [[Bindings|Bindings]]
   - [[Scene Hierarchy Bindings|Scene Hierarchy Bindings]]
   - [Construction Methods](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Construction-Methods)
