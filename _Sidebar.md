@@ -15,6 +15,13 @@
 - [[General Guidelines Recommendations Gotchas Tips and Tricks|General Guidelines, Recommendations, Gotchas, Tips and Tricks]]
 - [[Cheatsheet|Cheatsheet]]
 
+## Intermediate
+- Factories
+  - [[Creating Objects Dynamically|Creating Objects Dynamically]]
+  - [Sub-Containers And Factory-Facades](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Sub-Containers-And-Factory-Facades)
+- Scene Loading & Zenject
+  - [[Injecting data across scenes|Injecting data across scenes]]
+
 ## Advanced
 
 - Binding
@@ -31,7 +38,4 @@
   - [Scriptable Object Installer](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Scriptable-Object-Installer)
   - [Runtime Parameters For Installers](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Runtime-Parameters-For-Installers)
   - [Composite Installers](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Composite-Installers)
-- Factories
-  - [[Creating Objects Dynamically|Creating Objects Dynamically]]
-  - [Sub-Containers And Factory-Facades](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Sub-Containers-And-Factory-Facades)
 
