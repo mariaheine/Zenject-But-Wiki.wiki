@@ -16,6 +16,8 @@
 - [[Cheatsheet|Cheatsheet]]
 
 ## Intermediate
+> Things that you may not need immediately, but likely very soon (especially factories as those are needed to instantiate objects in runtime while having their dependencies properly injected).
+
 - Factories
   - [[Creating Objects Dynamically|Creating Objects Dynamically]]
   - [Sub-Containers And Factory-Facades](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Sub-Containers-And-Factory-Facades)
