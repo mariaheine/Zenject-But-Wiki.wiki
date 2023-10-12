@@ -7,7 +7,7 @@ Usually, when you want to customize different behaviour for a given scene depend
 For example, let's say we want to add some special keyboard shortcuts to your main production scene for testing purposes.  In order to do this using decorators, you would do the following:
 
 * Open the main production scene
-* Right click on the scene name within the scene hierarchy and select Add New Scene
+* Right click on the scene name within the scene hierarchy and select `Add New Scene`
 * Drag the scene so it's above the main scene
 * Right Click inside the new scene and select `Zenject -> Decorator Context`
 * Select the Decorator Context and set the 'Decorated Contract Name' field to 'Main'
