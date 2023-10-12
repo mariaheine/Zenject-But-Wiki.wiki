@@ -6,4 +6,4 @@ After adding this you can click on the `ZenjectDefaultSceneContractConfig` objec
 
 Note that the default scene for a given contract will also be used when using [scene decorators](#scenes-decorator)
 
-Note that this is an editor only feature.  The default contract names will not be used in builds.  In those cases you will have to explicitly load the correct parent scenes yourself in code.
+> 🔥 Note that this is an editor only feature.  The default contract names will not be used in builds.  In those cases you will have to explicitly load the correct parent scenes yourself in code.
