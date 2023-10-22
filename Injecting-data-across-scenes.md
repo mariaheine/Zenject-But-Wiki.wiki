@@ -120,4 +120,4 @@ public class Foo
 }
 ```
 
-The `ZenjectSceneLoader` class also allows for more complex scenarios, such as loading a scene as a "child" of the current scene, which would cause the new scene to inherit all the dependencies in the current scene.  However, it is often better to use [Scene Contract Names](#scene-parenting) for this instead.
+The `ZenjectSceneLoader` class also allows for more complex scenarios, such as loading a scene as a "child" of the current scene, which would cause the new scene to inherit all the dependencies in the current scene.  However, it is often better to use [[Scene Contract Names|Multi Scene Editing in Zenject aka. Scene Parenting Using Contract Names]] for this instead.
