@@ -1,6 +1,11 @@
-## Core
+## Introduction
 
 - [Introduction](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Introduction)
+- What is Dependency Injection?
+  - [[Theory|Theory]]
+
+## Core
+
 - Register Bindings to the DI Container (rework this section maybe split it into segments)
   - [[Bindings|Bindings]]
   - [[Scene Hierarchy Bindings|Scene Hierarchy Bindings]]
