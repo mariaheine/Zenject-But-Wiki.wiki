@@ -1,8 +1,9 @@
 ## Introduction
 
-- [Introduction](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Introduction)
+- [[Introduction|Introduction]]
 - What is Dependency Injection?
   - [[Theory|Theory]]
+  - [[Misconceptions|Misconceptions]]
 
 ## Core
 
