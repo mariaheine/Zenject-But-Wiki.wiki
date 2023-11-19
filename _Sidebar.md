@@ -4,6 +4,7 @@
 - What is Dependency Injection?
   - [[Theory|Theory]]
   - [[Misconceptions|Misconceptions]]
+- [[FAQ|FAQ]]
 
 ## Core
 
