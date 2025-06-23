@@ -9,7 +9,7 @@
 ## Core
 
 - Register Bindings to the DI Container (rework this section maybe split it into segments)
-  - [[Bindings|Bindings]]
+  - [[Intro|Intro]]
   - [[Scene Hierarchy Bindings|Scene Hierarchy Bindings]]
   - [Construction Methods](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Construction-Methods)
 - Using Non-MonoBehaviour Classes
