@@ -10,6 +10,7 @@
 
 - Register Bindings to the DI Container (rework this section maybe split it into segments)
   - [[Intro|Intro]]
+  - [[Injection|Injection]]
   - [[Scene Hierarchy Bindings|Scene Hierarchy Bindings]]
   - [Construction Methods](https://github.com/mariaheine/Zenject-But-Wiki/wiki/Construction-Methods)
 - Using Non-MonoBehaviour Classes
